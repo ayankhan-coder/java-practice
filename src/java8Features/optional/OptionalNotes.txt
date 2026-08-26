@@ -1,0 +1,64 @@
+1:What is Optional?
+Optional is a Java class used to represent a value that may or may not be present.
+It helps you avoid problems like NullPointerException when a value is null.
+java8Features.optional.Optional_Class<T> is a container that can either contain a value or contain nothing.
+
+
+
+*************** Methods of Optional ******************
+
+Method	                Purpose
+of()	                Creates Optional with a non-null value
+ofNullable()	        Creates Optional that may contain null
+empty()	                Creates an empty Optional
+isPresent()	            Checks whether a value exists
+isEmpty()	            Checks whether no value exists
+get()	                Gets the value
+orElse()	            Returns value, or a default if empty
+orElseGet()	            Gets a default value using a Supplier
+orElseThrow()	        Throws exception if empty
+ifPresent()	            Executes code if a value exists
+ifPresentOrElse()	    Executes different code depending on whether value exists
+map()	                Transforms the value
+flatMap()	            Transforms using another Optional
+filter()	            Keeps value only if it matches a condition
+or()	                Provides another Optional if empty
+stream()	            Converts Optional to a Stream
+
+CREATION
+────────────────────
+of()
+ofNullable()
+empty()
+
+CHECKING
+────────────────────
+isPresent()
+isEmpty()
+
+ACTION
+────────────────────
+ifPresent()
+
+DEFAULT VALUE
+────────────────────
+orElse()
+orElseGet()
+
+ERROR
+────────────────────
+orElseThrow()
+
+TRANSFORMATION
+────────────────────
+map()
+filter()
+
+OPTIONAL CHAINING
+────────────────────
+or()
+flatMap()
+
+STREAM CONNECTION
+────────────────────
+stream()
